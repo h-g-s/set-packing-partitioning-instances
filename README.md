@@ -1,9 +1,9 @@
 # SPP-dominant MIP instances
 
 A research collection combining **MIPLIB 2017** models with additional real
-application models collected over the years. The collection contains **47**
+application models collected over the years. The collection contains **53**
 instances: **29 strictly pure binary set packing/partitioning models** and
-**18 separately labeled supplemental application models** (RMP) with additional
+**24 separately labeled supplemental application models** (RMP) with additional
 rows. It is not a claim that every supplemental row is packing or partitioning.
 Here **SPP-dominant** means at least 90% of the original rows are set packing
 or set partitioning; **pure SPP** means 100%. Counts use the exact positive-unit
@@ -12,10 +12,17 @@ row definition below, not rounded feature percentages.
 See [instance characteristics](CHARACTERISTICS.md) for model dimensions,
 nonzeros, row counts and native slack coverage; [instances.tsv](instances.tsv)
 provides source attribution, cohort labels and SHA-256 checksums.
-[metadata/all-features.tsv](metadata/all-features.tsv) contains fresh features
-for all 403 screened source models, computed by COIN-OR's `OsiFeatures`.
-No solver-performance result was used to select or exclude an instance.
+[metadata/all-features.tsv](metadata/all-features.tsv) contains
+`OsiFeatures` data for 409 screened source models. The original selection was
+structural. The six later additions `rmp20`–`rmp25` are SPP-dominant models
+on which CBC [recorded a SppGrasp incumbent](metadata/sppgrasp-additions.tsv).
+Three have continuous columns and do not pass the original-model native-slack
+eligibility test; they exercise SppGrasp after preprocessing.
 All models are distributed unchanged as compressed MPS files in `instances/`.
+
+Reference objectives are in [bks.tsv](bks.tsv). For `rmp20`–`rmp25`, the
+[solution files](solutions/) contain all nonzero values of validated
+incumbents in CBC `.sol` format; omitted variables are zero.
 
 ## CBC SppGrasp experiment
 
@@ -23,8 +30,9 @@ All models are distributed unchanged as compressed MPS files in `instances/`.
 
 The [updated report](results/2026-10-28-sppgrasp-auto-confirmation/UPDATED-REPORT.md)
 and [PDF](results/2026-10-28-sppgrasp-auto-confirmation/sppgrasp-auto-confirmation.pdf)
-cover **564 validated solves**: all 47 models, four matched seeds and three arms,
-with 1,800 seconds per solve. Every arm uses the same frozen Nauty-free binary.
+cover **564 validated solves**: all 47 models then in the collection, four
+matched seeds and three arms, with 1,800 seconds per solve. Every arm uses the
+same frozen Nauty-free binary.
 
 | Metric (188 solves per arm) | OFF | Unchanged ON | 500M work + FPump retained |
 |:--|--:|--:|--:|
@@ -50,8 +58,8 @@ and repaired runs were not mixed.
 
 ### Original OFF/ON protocol and earlier rounds
 
-The original comparison covers **the whole 47-instance collection**, including
-air03 and models that may not benefit. It compares clean upstream CBC's current
+The original comparison covers **all 47 instances in the original collection**,
+including air03 and models that may not benefit. It compares clean upstream CBC's current
 disabled setting with explicit `-sppGrasp on` in the **same frozen binary**.
 No solver defaults, heuristic budgets, FPump settings or search ordering are
 changed. Internal trigger-policy design is outside the scope of this report.
@@ -101,7 +109,8 @@ see its [source provenance](results/2026-10-26-sppgrasp-1800s-nonauty/SOURCE.md)
 Build the dependency stack with `cbc-workspace`'s `config --opt --no-nauty --install`,
 using the commits and flags recorded in the experiment manifest. Compile
 `tools/extract_features.cpp` against the installed `cbc` and `osi-clp`
-pkg-config packages. `tools/curate.py --help` describes fresh extraction.
+pkg-config packages. `tools/curate.py --help` describes the original
+403-model structural screening, before the six later additions.
 
 `tools/run_study.py --help` runs and validates a frozen paired benchmark.
 `tools/report.py --help` regenerates whole-collection statistics and figures
@@ -133,6 +142,7 @@ Please cite:
 > Mixed-Integer Programming Library*. Mathematical Programming Computation.
 > https://doi.org/10.1007/s12532-020-00194-3
 
-Reference objectives use the official MIPLIB solution file v37 and the local
-collection's BKS table. A best-known value is **not** necessarily a proven optimum.
+Reference objectives use the official MIPLIB solution file v37, the local
+collection's BKS table, and the solver runs cited for the later additions.
+A best-known value is **not** necessarily a proven optimum.
 Models and references are supplied without warranty.

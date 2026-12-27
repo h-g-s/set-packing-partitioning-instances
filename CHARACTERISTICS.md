@@ -50,5 +50,11 @@ Native eligibility is a structural check, not a performance label.
 | rmp16 | supplemental | 3959 | 15195 | 96406 | 1941 | 1989 | 29 | 1941 | Collected application |
 | rmp17 | supplemental | 4870 | 10163 | 59859 | 2587 | 2252 | 31 | 2587 | Collected application |
 | rmp18 | supplemental | 3575 | 49498 | 348872 | 1481 | 2003 | 91 | 1481 | Collected application |
+| rmp20 | supplemental | 2730 | 24132 | 117633 | 802 | 1711 | 217 | 802 | Collected application |
+| rmp21 | supplemental | 2744 | 24367 | 122860 | 887 | 1702 | 155 | 887 | Collected application |
+| rmp22 | supplemental | 2604 | 29545 | 143480 | 820 | 1620 | 164 | 820 | Collected application |
+| rmp23 | supplemental | 4061 | 76736 | 340530 | 1736 | 2192 | 133 | 0 | Collected application |
+| rmp24 | supplemental | 4459 | 76702 | 363813 | 1702 | 2553 | 204 | 0 | Collected application |
+| rmp25 | supplemental | 4017 | 76755 | 418145 | 1755 | 2083 | 179 | 0 | Collected application |
 | t1717 | pure | 551 | 73885 | 325689 | 551 | 0 | 0 | 326 | MIPLIB 2017 |
 | t1722 | pure | 338 | 36630 | 133096 | 338 | 0 | 0 | 163 | MIPLIB 2017 |

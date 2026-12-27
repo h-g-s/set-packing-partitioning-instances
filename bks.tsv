@@ -44,5 +44,11 @@ rmp15	best_known	80174.203103023698	min	MIPLIB v37 / local BKS
 rmp16	best_known	177248.25691	min	MIPLIB v37 / local BKS
 rmp17	best_known	201053.28343503078	min	MIPLIB v37 / local BKS
 rmp18	best_known	30831.214068446541	min	MIPLIB v37 / local BKS
+rmp20	optimal	148328.3695557	min	CBC / HiGHS / SCIP (Artemis)
+rmp21	optimal	266443.1850637	min	CBC / HiGHS / SCIP (Artemis)
+rmp22	optimal	153701.32544352	min	CBC / HiGHS / SCIP (Artemis)
+rmp23	optimal	192238.95882414	min	CBC / HiGHS / SCIP (Artemis)
+rmp24	best_known	204322.22134347	min	HiGHS overnight (Artemis)
+rmp25	optimal	346402.29299573	min	CBC (Artemis)
 t1717	best_known	158260	min	MIPLIB v37 / local BKS
 t1722	best_known	108953.0	min	MIPLIB v37 / local BKS
