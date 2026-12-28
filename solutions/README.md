@@ -7,7 +7,12 @@ optima (`optimal`) from validated incumbents without a proof (`best_known`).
 The repository's `tools/cbc_validate_sol.cpp` checker validates the vector
 against the original MPS, including the objective, rows, bounds and integrality.
 
-The `rmp20`–`rmp25` references were sought on an AMD Ryzen 9 9950X3D2 workstation
+The `rmp20`–`rmp25` references were sought on the original models, before
+implicitly binary continuous variables in `rmp23`–`rmp25` were declared
+binary (see the [repository README](../README.md)). The reference solutions
+remain feasible for the updated models.
+
+The references were sought on an AMD Ryzen 9 9950X3D2 workstation
 with CBC `2.933-222-gadcebaba-dirty` (frozen executable SHA-256
 `7658e5077813e33a933db20451d3d3ec2b0ac1a329e336a783909dc48a8141bf`),
 HiGHS 1.15.1 and SCIP 10.0.2. The main runs used up to 3,600 elapsed seconds

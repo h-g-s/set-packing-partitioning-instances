@@ -1,24 +1,46 @@
 # SPP-dominant MIP instances
 
 A research collection combining **MIPLIB 2017** models with additional real
-application models collected over the years. The collection contains **53**
-instances: **29 strictly pure binary set packing/partitioning models** and
-**24 separately labeled supplemental application models** (RMP) with additional
-rows. It is not a claim that every supplemental row is packing or partitioning.
-Here **SPP-dominant** means at least 90% of the original rows are set packing
-or set partitioning; **pure SPP** means 100%. Counts use the exact positive-unit
-row definition below, not rounded feature percentages.
+application models collected over the years. The collection contains **59**
+instances: **35 pure binary set packing/partitioning models** and **24
+separately labeled supplemental application models** (RMP). **Pure SPP** means
+all nonempty rows are positive-unit set packing or partitioning rows; redundant
+empty rows are allowed. **SPP-dominant** means at least 90% of the original
+rows are such packing or partitioning rows. Counts use exact row checks, not
+rounded feature percentages. The supplemental RMP models also contain only
+such nonempty rows and redundant empty rows.
 
 See [instance characteristics](CHARACTERISTICS.md) for model dimensions,
 nonzeros, row counts and native slack coverage; [instances.tsv](instances.tsv)
 provides source attribution, cohort labels and SHA-256 checksums.
 [metadata/all-features.tsv](metadata/all-features.tsv) contains
-`OsiFeatures` data for 409 screened source models. The original selection was
+`OsiFeatures` data for 413 models; selected transformed models are represented
+as distributed. The original selection was
 structural. The six later additions `rmp20`–`rmp25` are SPP-dominant models
 on which CBC [recorded a SppGrasp incumbent](metadata/sppgrasp-additions.tsv).
-Three have continuous columns and do not pass the original-model native-slack
-eligibility test; they exercise SppGrasp after preprocessing.
-All models are distributed unchanged as compressed MPS files in `instances/`.
+In the original `rmp23`–`rmp25`, some continuous variables were implicitly
+binary: each belongs to one equality with binary variables, all coefficients
+equal to one and right-hand side one. These variables are now explicitly
+binary in the distributed MPS files. The models otherwise remain unchanged;
+their integer-feasible sets and LP relaxations are unchanged. The SppGrasp
+events and reference-solution runs describe the original versions.
+
+| Instance | Variables made binary | Original compressed MPS SHA-256 |
+|---|---:|---|
+| rmp23 | 124 | `14353c3f05b0f81ee88441588c4c5c26ab3e3e63e940ccb91955915ea825e45b` |
+| rmp24 | 26 | `e7b9be98ab2dd7e7fd2566f06c90b17216d9bcc63d72984ac85be5dcc37a5a01` |
+| rmp25 | 13 | `1e68d34cac607c578bd7ae96ce93e10428e5af9329bd9258cef080ae045332d3` |
+
+Six further MIPLIB 2017 models are `ivu59`, `z26`, and `sorrell3`, `sorrell4`,
+`sorrell7`, `sorrell8`. The Sorrell constraints were multiplied by -1 and
+their inequality senses reversed to expose positive-unit packing rows.
+`ivu59` was repacked and its row comments removed for CBC compatibility;
+column names and model data are unchanged. `z26` is unchanged and contains
+14 redundant empty rows. Original checksums, transformations, and official
+solution links are recorded in
+[`metadata/miplib-collection-additions.tsv`](metadata/miplib-collection-additions.tsv).
+All six published reference vectors were independently validated against the
+distributed models.
 
 Reference objectives are in [bks.tsv](bks.tsv). For `rmp20`–`rmp25`, the
 [solution files](solutions/) contain all nonzero values of validated
@@ -109,8 +131,9 @@ see its [source provenance](results/2026-10-26-sppgrasp-1800s-nonauty/SOURCE.md)
 Build the dependency stack with `cbc-workspace`'s `config --opt --no-nauty --install`,
 using the commits and flags recorded in the experiment manifest. Compile
 `tools/extract_features.cpp` against the installed `cbc` and `osi-clp`
-pkg-config packages. `tools/curate.py --help` describes the original
-403-model structural screening, before the six later additions.
+pkg-config packages. `tools/curate.py --help` describes the original 403-model structural
+screening. Running it rewrites the catalogs and does not reproduce the later
+RMP and MIPLIB collection additions.
 
 `tools/run_study.py --help` runs and validates a frozen paired benchmark.
 `tools/report.py --help` regenerates whole-collection statistics and figures
@@ -142,7 +165,7 @@ Please cite:
 > Mixed-Integer Programming Library*. Mathematical Programming Computation.
 > https://doi.org/10.1007/s12532-020-00194-3
 
-Reference objectives use the official MIPLIB solution file v37, the local
+Reference objectives use the official MIPLIB solution files v37 and v38, the local
 collection's BKS table, and the solver runs cited for the later additions.
 A best-known value is **not** necessarily a proven optimum.
 Models and references are supplied without warranty.

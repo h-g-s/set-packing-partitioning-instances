@@ -2,6 +2,7 @@
 
 Fresh OsiFeatures extraction; exact raw-row checks define membership.
 Native eligibility is a structural check, not a performance label.
+Redundant empty rows are counted as other rows; `z26` has 14.
 
 | Instance | Cohort | Rows | Columns | Nonzeros | Partitioning | Packing | Other rows | Native slack rows | Origin |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -25,6 +26,7 @@ Native eligibility is a structural check, not a performance label.
 | irp | pure | 39 | 20315 | 98254 | 39 | 0 | 0 | 39 | MIPLIB 2017 |
 | ivu06-big | pure | 1177 | 2277736 | 23125770 | 1177 | 0 | 0 | 1177 | MIPLIB 2017 |
 | ivu06 | pure | 1177 | 787239 | 8032303 | 1177 | 0 | 0 | 1177 | MIPLIB 2017 |
+| ivu59 | pure | 3436 | 2569996 | 36186332 | 3436 | 0 | 0 | 3436 | MIPLIB 2017 |
 | m100n500k4r1 | pure | 100 | 500 | 2000 | 0 | 100 | 0 | 0 | Collected application |
 | neos-1440225 | pure | 330 | 1285 | 14168 | 330 | 0 | 0 | 0 | Collected application |
 | neos-3226448-wkra | pure | 2208 | 10012 | 40048 | 2208 | 0 | 0 | 0 | MIPLIB 2017 |
@@ -53,8 +55,13 @@ Native eligibility is a structural check, not a performance label.
 | rmp20 | supplemental | 2730 | 24132 | 117633 | 802 | 1711 | 217 | 802 | Collected application |
 | rmp21 | supplemental | 2744 | 24367 | 122860 | 887 | 1702 | 155 | 887 | Collected application |
 | rmp22 | supplemental | 2604 | 29545 | 143480 | 820 | 1620 | 164 | 820 | Collected application |
-| rmp23 | supplemental | 4061 | 76736 | 340530 | 1736 | 2192 | 133 | 0 | Collected application |
-| rmp24 | supplemental | 4459 | 76702 | 363813 | 1702 | 2553 | 204 | 0 | Collected application |
-| rmp25 | supplemental | 4017 | 76755 | 418145 | 1755 | 2083 | 179 | 0 | Collected application |
+| rmp23 | supplemental | 4061 | 76736 | 340530 | 1736 | 2192 | 133 | 1736 | Collected application |
+| rmp24 | supplemental | 4459 | 76702 | 363813 | 1702 | 2553 | 204 | 1702 | Collected application |
+| rmp25 | supplemental | 4017 | 76755 | 418145 | 1755 | 2083 | 179 | 1755 | Collected application |
+| sorrell3 | pure | 169162 | 1024 | 338324 | 0 | 169162 | 0 | 0 | MIPLIB 2017 |
+| sorrell4 | pure | 504451 | 2048 | 1008902 | 0 | 504451 | 0 | 0 | MIPLIB 2017 |
+| sorrell7 | pure | 78848 | 2048 | 157696 | 0 | 78848 | 0 | 0 | MIPLIB 2017 |
+| sorrell8 | pure | 18944 | 2046 | 37888 | 0 | 18944 | 0 | 0 | MIPLIB 2017 |
 | t1717 | pure | 551 | 73885 | 325689 | 551 | 0 | 0 | 326 | MIPLIB 2017 |
 | t1722 | pure | 338 | 36630 | 133096 | 338 | 0 | 0 | 163 | MIPLIB 2017 |
+| z26 | pure | 850513 | 17937 | 1715613 | 0 | 850499 | 14 | 0 | MIPLIB 2017 |

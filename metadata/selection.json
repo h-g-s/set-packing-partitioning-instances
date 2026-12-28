@@ -1,12 +1,18 @@
 {
-  "screened": 409,
-  "selected": 53,
-  "rule": "pure: binary variables, every raw row all +1 with bounds [1,1] or [-inf,1]; original supplemental: remaining native SppGrasp-eligible models with at least 90% exact SPP rows",
+  "screened": 413,
+  "selected": 59,
+  "rule": "pure: binary variables, every nonempty row all +1 with bounds [1,1] or [-inf,1], with redundant empty rows allowed; original supplemental: remaining native SppGrasp-eligible models with at least 90% exact SPP rows",
   "original_screened": 403,
   "original_selected": 47,
   "supplemental_additions": {
     "instances": ["rmp20", "rmp21", "rmp22", "rmp23", "rmp24", "rmp25"],
     "rule": "At least 90% exact SPP rows and an incumbent attributed to SppGrasp by CBC; original-model native eligibility is not required"
+  },
+  "miplib_collection_additions": {
+    "instances": ["ivu59", "sorrell3", "sorrell4", "sorrell7", "sorrell8", "z26"],
+    "rule": "Feasible pure binary SPP models, allowing redundant empty rows and row-sign normalization; provenance and original input checksums are recorded in miplib-collection-additions.tsv",
+    "solution_file": "MIPLIB 2017 v38",
+    "solution_file_sha256": "10d8707da8d8ed9935af8ed94cb90fe62e038cc28aa7c653309470b9e8703ea7"
   },
   "feature_extractor": "OsiFeatures::compute plus raw-row checks and CbcSppGrasp::load",
   "miplib_list_sha256": "c416f857083e2b7ec6edad87acc80437e2ea4be65debdbe7c4f3072881981c3f",

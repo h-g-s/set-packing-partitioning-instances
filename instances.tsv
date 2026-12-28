@@ -19,6 +19,7 @@ eilD76	75	1898	19111	75	0	0	pure	75	1	min	Collected application		EPL-2.0	6891b20
 irp	39	20315	98254	39	0	0	pure	39	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_irp.html	Original MIPLIB terms	c587a00599896816d3edf62c1bbed531c27000b635bcd0b9f913442a232792e7
 ivu06-big	1177	2277736	23125770	1177	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06-big.html	Original MIPLIB terms	804aef2f1868dbef52cdaf98acf1823c5b19bdc295be046fc043bf472a3c9894
 ivu06	1177	787239	8032303	1177	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06.html	Original MIPLIB terms	c1bc0aa446a73e76f0c17a332c543e2dd37b52ba5e024d1f0f8ea88c7d49a02c
+ivu59	3436	2569996	36186332	3436	0	0	pure	3436	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu59.html	Original MIPLIB terms	22a13e199b9cc055916a949d9dfeaaae40da5b151809b154db26b4949be0f986
 m100n500k4r1	100	500	2000	0	100	0	pure	0	0	min	Collected application		EPL-2.0	9637f3f99b3535f9285d79c3f2c85b0d9b69fac4feda027900dc924c3c396875
 neos-1440225	330	1285	14168	330	0	0	pure	0	0	min	Collected application		EPL-2.0	bf01cd7a79180122798510baaff1eecdf39712ef1442b505ee60b5189c938181
 neos-3226448-wkra	2208	10012	40048	2208	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-3226448-wkra.html	Original MIPLIB terms	30369351b7e9ee75bc2194894b8454a25b823199b8df747f7fe43e55a9d9a90e
@@ -47,8 +48,13 @@ rmp18	3575	49498	348872	1481	2003	91	supplemental	1481	1	min	Collected applicati
 rmp20	2730	24132	117633	802	1711	217	supplemental	802	1	min	Collected application		EPL-2.0	05a62083dca545e37dd6a23fd61854a39aebcb90a4944bb873eed0aabe199761
 rmp21	2744	24367	122860	887	1702	155	supplemental	887	1	min	Collected application		EPL-2.0	9f40df1278b4236f4256a04858179a0666431f53c4484673039297a495b6da3a
 rmp22	2604	29545	143480	820	1620	164	supplemental	820	1	min	Collected application		EPL-2.0	1a4e131bf1441c8cb58fc42521844fb68f70d208cc6e0670809234144229ba6c
-rmp23	4061	76736	340530	1736	2192	133	supplemental	0	0	min	Collected application		EPL-2.0	14353c3f05b0f81ee88441588c4c5c26ab3e3e63e940ccb91955915ea825e45b
-rmp24	4459	76702	363813	1702	2553	204	supplemental	0	0	min	Collected application		EPL-2.0	e7b9be98ab2dd7e7fd2566f06c90b17216d9bcc63d72984ac85be5dcc37a5a01
-rmp25	4017	76755	418145	1755	2083	179	supplemental	0	0	min	Collected application		EPL-2.0	1e68d34cac607c578bd7ae96ce93e10428e5af9329bd9258cef080ae045332d3
+rmp23	4061	76736	340530	1736	2192	133	supplemental	1736	1	min	Collected application		EPL-2.0	992937b150bd3d99713d0c4e716e66fa8a0912ae7d85730dad94e38586c2db3b
+rmp24	4459	76702	363813	1702	2553	204	supplemental	1702	1	min	Collected application		EPL-2.0	e1002b1639d755e99784bb406c2b6957f2e5a2443ed596ccd98f9fdaf353f568
+rmp25	4017	76755	418145	1755	2083	179	supplemental	1755	1	min	Collected application		EPL-2.0	2df78702e052cfda8a2bf169aeedd451a4ebd1098ba95d3cb29c3b4906bbbe33
+sorrell3	169162	1024	338324	0	169162	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell3.html	Original MIPLIB terms	e69c365de9eb0c638fe4cfa82a67ffcd0a84792c509d935b9805ae1c79944f3f
+sorrell4	504451	2048	1008902	0	504451	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell4.html	Original MIPLIB terms	1787bd2c3cd9045387e8740f3b7c57fb9ad28a51aa1662ddec21a7aeb52c728a
+sorrell7	78848	2048	157696	0	78848	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell7.html	Original MIPLIB terms	9dc59e3d4e39ab32b03b8c002306203efbc208d860a102290653b2f8fe3bc645
+sorrell8	18944	2046	37888	0	18944	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell8.html	Original MIPLIB terms	c30f676626a75df5a48dc4c48f2d3a4d226b3e9a7e9e511c4d275b935c5f7874
 t1717	551	73885	325689	551	0	0	pure	326	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1717.html	Original MIPLIB terms	f2672f9861745d4c8925a40c7cf9344870c7b2da6136b1d331b176e4e22fc8bb
 t1722	338	36630	133096	338	0	0	pure	163	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1722.html	Original MIPLIB terms	c082336ddc966656cc084c90bdb281d50f5729901c8d6e0066196931c6c67daa
+z26	850513	17937	1715613	0	850499	14	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_z26.html	Original MIPLIB terms	63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783

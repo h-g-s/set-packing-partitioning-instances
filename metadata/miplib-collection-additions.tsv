@@ -1,0 +1,7 @@
+instance	original_sha256	transformation	reference_solution_url
+ivu59	b0c8915ad29aaab53aa809b62ca2bdf8398f03aad27b07c58d98f3217e67c48e	Removed row comments and repacked COLUMNS records	https://miplib.zib.de/downloads/solutions/ivu59/7/ivu59.sol.gz
+sorrell3	e9a501f223cb00d892f7919054cc4c9671dc816ac8be48908cd7f396e9576869	Multiplied constraint coefficients and RHS by -1 and reversed inequality senses	https://miplib.zib.de/downloads/solutions/sorrell3/1/sorrell3.sol.gz
+sorrell4	c1505e52860fefd55aec578c70e7834d29cc199d91e6bc05bed8479c324dfaf7	Multiplied constraint coefficients and RHS by -1 and reversed inequality senses	https://miplib.zib.de/downloads/solutions/sorrell4/3/sorrell4.sol.gz
+sorrell7	11b427bdaf61e4d7b54268b26bdf37707a446df82e6e7cbcce88751ad1997b45	Multiplied constraint coefficients and RHS by -1 and reversed inequality senses	https://miplib.zib.de/downloads/solutions/sorrell7/8/sorrell7.sol.gz
+sorrell8	f4c2a95d93d72f166c67fd5736006e62681e27661fd07425801e212c28b1eeb5	Multiplied constraint coefficients and RHS by -1 and reversed inequality senses	https://miplib.zib.de/downloads/solutions/sorrell8/2/sorrell8.sol.gz
+z26	63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783	Unchanged	https://miplib.zib.de/downloads/solutions/z26/12/z26.sol.gz
