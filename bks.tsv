@@ -51,6 +51,9 @@ rmp22	optimal	153701.32544352	min	CBC / HiGHS / SCIP (Artemis)
 rmp23	optimal	192238.95882414	min	CBC / HiGHS / SCIP (Artemis)
 rmp24	best_known	204322.22134347	min	HiGHS overnight (Artemis)
 rmp25	optimal	346402.29299573	min	CBC (Artemis)
+rmp26	best_known	89397.238809349772	min	CBC SppGrasp 1h (Artemis), validated
+rmp27	best_known	250850.70779254238	min	CBC SppGrasp 1h (Artemis), validated
+rmp28	best_known	348373.15228399704	min	CBC SppGrasp 2h 16 threads (Artemis), validated
 sorrell3	optimal	-16	min	MIPLIB v38
 sorrell4	optimal	-24	min	MIPLIB v38
 sorrell7	best_known	-198.0	min	MIPLIB v38

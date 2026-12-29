@@ -1,20 +1,21 @@
 # SPP-dominant MIP instances
 
 A research collection combining **MIPLIB 2017** models with additional real
-application models collected over the years. The collection contains **59**
-instances: **35 pure binary set packing/partitioning models** and **24
+application models collected over the years. The collection contains **62**
+instances: **35 pure binary set packing/partitioning models** and **27
 separately labeled supplemental application models** (RMP). **Pure SPP** means
 all nonempty rows are positive-unit set packing or partitioning rows; redundant
 empty rows are allowed. **SPP-dominant** means at least 90% of the original
 rows are such packing or partitioning rows. Counts use exact row checks, not
-rounded feature percentages. The supplemental RMP models also contain only
-such nonempty rows and redundant empty rows.
+rounded feature percentages. The supplemental RMP cohort is retained
+separately even when its models also satisfy the pure SPP structural
+definition; they contain only such nonempty rows and redundant empty rows.
 
 See [instance characteristics](CHARACTERISTICS.md) for model dimensions,
 nonzeros, row counts and native slack coverage; [instances.tsv](instances.tsv)
 provides source attribution, cohort labels and SHA-256 checksums.
 [metadata/all-features.tsv](metadata/all-features.tsv) contains
-`OsiFeatures` data for 413 models; selected transformed models are represented
+`OsiFeatures` data for 416 models; selected transformed models are represented
 as distributed. The original selection was
 structural. The six later additions `rmp20`–`rmp25` are SPP-dominant models
 on which CBC [recorded a SppGrasp incumbent](metadata/sppgrasp-additions.tsv).
@@ -31,6 +32,12 @@ events and reference-solution runs describe the original versions.
 | rmp24 | 26 | `e7b9be98ab2dd7e7fd2566f06c90b17216d9bcc63d72984ac85be5dcc37a5a01` |
 | rmp25 | 13 | `1e68d34cac607c578bd7ae96ce93e10428e5af9329bd9258cef080ae045332d3` |
 
+The unchanged models `rmp_7`, `rmp_8` and `rmp_9` were added as `rmp26`,
+`rmp27` and `rmp28`, respectively. They are binary, with only packing,
+partitioning and redundant empty rows. Original filenames, checksums and
+partial-start provenance are in
+[`metadata/rmp26-28-provenance.tsv`](metadata/rmp26-28-provenance.tsv).
+
 Six further MIPLIB 2017 models are `ivu59`, `z26`, and `sorrell3`, `sorrell4`,
 `sorrell7`, `sorrell8`. The Sorrell constraints were multiplied by -1 and
 their inequality senses reversed to expose positive-unit packing rows.
@@ -42,7 +49,7 @@ solution links are recorded in
 All six published reference vectors were independently validated against the
 distributed models.
 
-Reference objectives are in [bks.tsv](bks.tsv). For `rmp20`–`rmp25`, the
+Reference objectives are in [bks.tsv](bks.tsv). For `rmp20`–`rmp28`, the
 [solution files](solutions/) contain all nonzero values of validated
 incumbents in CBC `.sol` format; omitted variables are zero.
 

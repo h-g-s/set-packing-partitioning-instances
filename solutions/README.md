@@ -7,6 +7,24 @@ optima (`optimal`) from validated incumbents without a proof (`best_known`).
 The repository's `tools/cbc_validate_sol.cpp` checker validates the vector
 against the original MPS, including the objective, rows, bounds and integrality.
 
+For `rmp26` and `rmp27`, the supplied partial starts are preserved in
+`starts/`. Setting omitted variables to zero left 20 and 55 partitioning
+rows uncovered, respectively. Each missing row was covered by its cheapest
+available singleton column, yielding complete vectors independently validated
+against the original models. No start was supplied for `rmp28`.
+
+The `rmp26`–`rmp28` reference vectors originate from one-hour standalone CBC
+SppGrasp runs on Artemis, using four threads per instance, seed 6401, and CBC
+`2.933-385-g7754f098` (binary SHA-256
+`af3a98364588afcbcc473dd27c349737825080e7686210e67e4aead9d1bc1d2a`).
+The runs used validated incumbents from approximately 10-second SppGrasp
+runs on `sdust`. Those short runs started from the completed supplied vectors
+for `rmp26` and `rmp27`, and without a start for `rmp28`. A second one-hour
+run with seed 6402 and the first-round incumbent as a start improved `rmp28`;
+the other two objectives did not improve. A further two-hour `rmp28` run,
+using 16 threads, seed 6403 and the second-round incumbent as a start, found
+the current reference. These validated incumbents are not optimality proofs.
+
 The `rmp20`–`rmp25` references were sought on the original models, before
 implicitly binary continuous variables in `rmp23`–`rmp25` were declared
 binary (see the [repository README](../README.md)). The reference solutions

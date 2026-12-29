@@ -58,6 +58,9 @@ Redundant empty rows are counted as other rows; `z26` has 14.
 | rmp23 | supplemental | 4061 | 76736 | 340530 | 1736 | 2192 | 133 | 1736 | Collected application |
 | rmp24 | supplemental | 4459 | 76702 | 363813 | 1702 | 2553 | 204 | 1702 | Collected application |
 | rmp25 | supplemental | 4017 | 76755 | 418145 | 1755 | 2083 | 179 | 1755 | Collected application |
+| rmp26 | supplemental | 5376 | 77463 | 341885 | 2463 | 2763 | 150 | 2463 | Collected application |
+| rmp27 | supplemental | 4951 | 77202 | 436558 | 2202 | 2556 | 193 | 2202 | Collected application |
+| rmp28 | supplemental | 4014 | 112261 | 635623 | 1755 | 2077 | 182 | 1755 | Collected application |
 | sorrell3 | pure | 169162 | 1024 | 338324 | 0 | 169162 | 0 | 0 | MIPLIB 2017 |
 | sorrell4 | pure | 504451 | 2048 | 1008902 | 0 | 504451 | 0 | 0 | MIPLIB 2017 |
 | sorrell7 | pure | 78848 | 2048 | 157696 | 0 | 78848 | 0 | 0 | MIPLIB 2017 |

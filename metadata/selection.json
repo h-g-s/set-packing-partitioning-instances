@@ -1,6 +1,6 @@
 {
-  "screened": 413,
-  "selected": 59,
+  "screened": 416,
+  "selected": 62,
   "rule": "pure: binary variables, every nonempty row all +1 with bounds [1,1] or [-inf,1], with redundant empty rows allowed; original supplemental: remaining native SppGrasp-eligible models with at least 90% exact SPP rows",
   "original_screened": 403,
   "original_selected": 47,
@@ -16,5 +16,10 @@
   },
   "feature_extractor": "OsiFeatures::compute plus raw-row checks and CbcSppGrasp::load",
   "miplib_list_sha256": "c416f857083e2b7ec6edad87acc80437e2ea4be65debdbe7c4f3072881981c3f",
-  "miplib_solu_sha256": "04250ce7597bdc14f6341b323c8b4be42416102e370f93102fab1ff1f85aa977"
+  "miplib_solu_sha256": "04250ce7597bdc14f6341b323c8b4be42416102e370f93102fab1ff1f85aa977",
+  "rmp_2026_12_additions": {
+    "instances": ["rmp26", "rmp27", "rmp28"],
+    "rule": "Supplemental application models: binary, positive-unit SPP rows and redundant empty rows",
+    "provenance_file": "rmp26-28-provenance.tsv"
+  }
 }
