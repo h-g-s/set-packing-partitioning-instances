@@ -1,63 +1,153 @@
-instance	rows	columns	nonzeros	partitioning	packing	other_rows	cohort	native_slack_rows	native_eligible	sense	origin	source_url	license	sha256
-air03	124	10757	91028	124	0	0	pure	118	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air03.html	Original MIPLIB terms	3ad400c1afb949cf75b3da5fd7e74cff034684f3acdeb893e8e2c6e9fa934557
-air04	823	8904	72965	823	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air04.html	Original MIPLIB terms	54f5958f9d3395c45b7dfe70507117777ad914f42f4cd07d50d291bdb6a324a6
-air05	426	7195	52121	426	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air05.html	Original MIPLIB terms	8e03d2b90834dc1fe15c908247fdd8baf76e208aa310508caa0734e5245692cc
-cdc7-4-3-2	14478	11811	259842	0	14478	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_cdc7-4-3-2.html	Original MIPLIB terms	7cb233a7b3df00065ebe43aff1e991ff2884e5defa8cc951b0c568ab25a754f4
-cod105	1024	1024	57344	0	1024	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_cod105.html	Original MIPLIB terms	f0007f47d356d70d1843e371ac75c7dbfdef4a2947785d47059e61821097e15a
-ds-big	1042	174997	4623442	1042	0	0	pure	1042	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ds-big.html	Original MIPLIB terms	1114f15fea99c5719b3d80ff766da83b28b49ff1fe3b8912cf6d012bd39bacb9
-ds	656	67732	1024059	656	0	0	pure	656	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ds.html	Original MIPLIB terms	21e91edbed3af66131a3f173149b0ef0cdb335f50f72f675bc2e589be971f4df
-eil33-2	32	4516	44243	32	0	0	pure	32	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eil33-2.html	Original MIPLIB terms	2d349f8ba12aaf170c9f8bf85327d6592cc0f4d89d300dfb77197acd34a7ffb1
-eilA101-2	100	65832	959373	100	0	0	pure	100	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eilA101-2.html	Original MIPLIB terms	b5e3dcc14719474fd6f58e4e090dc5e20add8a5858aaf9a6003e676238badf08
-eilA76	75	1422	10967	75	0	0	pure	75	1	min	Collected application		EPL-2.0	c5a1dad0e05d05c69bb8c3195fc148758ce755f275916eacccd131be13c2dd71
-eilB101.2	100	53444	577946	100	0	0	pure	100	1	min	Collected application		EPL-2.0	daaf9295a1f19fedcf90cfe319df8e96e9482e6549aabcbfb61f3b197e4c833d
-eilB101	100	2818	24120	100	0	0	pure	100	1	min	Collected application		EPL-2.0	0f27eec175bbfc29cdf0786bd20ab7d28ddee8ede0bebd64f97b56ce209e7e87
-eilB76	75	1060	6296	75	0	0	pure	75	1	min	Collected application		EPL-2.0	9023b3911fdd88acad72dda0e05d55df2b4158c3f41ff19d10fd25d4722796c2
-eilC76-2	75	28599	314837	75	0	0	pure	75	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eilC76-2.html	Original MIPLIB terms	b8de2736ded25d43f5f4e63c6539f425fc309e27d410177898bd57dd3ba99ca0
-eilC76	75	1644	14673	75	0	0	pure	75	1	min	Collected application		EPL-2.0	37209c7d65aa5077b6ab29a1e27c5e2ebc75de48623faf06de59ab42cd43df66
-eilD76.2	75	30588	381749	75	0	0	pure	75	1	min	Collected application		EPL-2.0	cca357aca76d8b686de9a80db56018786ac5db16354c384c81ebd0e8e2b6af0d
-eilD76	75	1898	19111	75	0	0	pure	75	1	min	Collected application		EPL-2.0	6891b206c71e43493616264f738de9472954f780801c8830e7f9f16f1a204c1b
-irp	39	20315	98254	39	0	0	pure	39	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_irp.html	Original MIPLIB terms	c587a00599896816d3edf62c1bbed531c27000b635bcd0b9f913442a232792e7
-ivu06-big	1177	2277736	23125770	1177	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06-big.html	Original MIPLIB terms	804aef2f1868dbef52cdaf98acf1823c5b19bdc295be046fc043bf472a3c9894
-ivu06	1177	787239	8032303	1177	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06.html	Original MIPLIB terms	c1bc0aa446a73e76f0c17a332c543e2dd37b52ba5e024d1f0f8ea88c7d49a02c
-ivu59	3436	2569996	36186332	3436	0	0	pure	3436	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu59.html	Original MIPLIB terms	22a13e199b9cc055916a949d9dfeaaae40da5b151809b154db26b4949be0f986
-m100n500k4r1	100	500	2000	0	100	0	pure	0	0	min	Collected application		EPL-2.0	9637f3f99b3535f9285d79c3f2c85b0d9b69fac4feda027900dc924c3c396875
-neos-1440225	330	1285	14168	330	0	0	pure	0	0	min	Collected application		EPL-2.0	bf01cd7a79180122798510baaff1eecdf39712ef1442b505ee60b5189c938181
-neos-3226448-wkra	2208	10012	40048	2208	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-3226448-wkra.html	Original MIPLIB terms	30369351b7e9ee75bc2194894b8454a25b823199b8df747f7fe43e55a9d9a90e
-neos-807456	840	1635	4905	840	0	0	pure	0	0	min	Collected application		EPL-2.0	a7f2a0fa19b96ad580d2ad6d16643dfd8b5b6c6467f009f6592edf267d39bc2d
-nw04	36	87482	636666	36	0	0	pure	28	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_nw04.html	Original MIPLIB terms	c5ffad5996c481756028013399e052793e3ff3ec70e9f5f15c6bc471abe5389a
-p6b	5852	462	11704	0	5852	0	pure	0	0	min	Collected application		EPL-2.0	45fac8898c3c8bbd9a0321f499d8dff1d099873d2c10f3fdfa40649897452bd5
-pdistuchoa	26314	500	52628	0	26314	0	pure	0	0	min	Collected application		EPL-2.0	520e54df8dc1f5a5f1f0f311cdee5b1e393be31f5813c43c68d67e9ae16b56c3
-rmp01	2074	34544	177705	565	1344	165	supplemental	565	1	min	Collected application		EPL-2.0	bd0b13113626ba56f71901e50b4e5f2be15e890654e3de5897c82ecea9e67a27
-rmp02	2314	31195	157873	745	1439	130	supplemental	745	1	min	Collected application		EPL-2.0	6f79ff7ff8a835085cff8a4f1cf9c455978dde502e04e5ca9d96a2cfe2c3f18e
-rmp03	2225	22821	116443	766	1342	117	supplemental	766	1	min	Collected application		EPL-2.0	07f2269c20e597aebfb5b4f74346879da441c55e377a8ca897da55a5933f4c3a
-rmp04	2408	35127	180519	861	1443	104	supplemental	861	1	min	Collected application		EPL-2.0	45e1db172ff50719014f3cca593540ed1a200b7a6c362edc350a7409b3fc5ac6
-rmp05	292	974	4523	95	193	4	supplemental	95	1	min	Collected application		EPL-2.0	c4a7babc67102f513ae859523e964b87c3f36d10ac18bcf05da4d309aeadc758
-rmp06	254	679	2923	104	147	3	supplemental	104	1	min	Collected application		EPL-2.0	3894bab16809b38fc49ea5f5f398114edf07a3c5fa17ee739509bd82c411e96f
-rmp07	322	1216	5589	121	200	1	supplemental	121	1	min	Collected application		EPL-2.0	8e6e3c1e641da402d5aa546e97fbc1d6991cd0e30fc51692904a5ea7bc772f8f
-rmp08	329	1044	4750	122	193	14	supplemental	122	1	min	Collected application		EPL-2.0	cc6861fea5cd339985d6e0cf5fe257253bc0e5be5d13ab7a4c5dd52a1b4adee0
-rmp09	2534	28671	151641	917	1477	140	supplemental	917	1	min	Collected application		EPL-2.0	e9c8feb2034cbfba5def7d25c11f64115c66639793df6f9e69ce41fcd8b68e2f
-rmp10	2471	34938	188285	814	1532	125	supplemental	814	1	min	Collected application		EPL-2.0	45684ddc60dc8d09a69226260ccefb512d40134cbbe25faf28c705c15f4d66a1
-rmp11	3295	13798	80474	1443	1802	50	supplemental	1443	1	min	Collected application		EPL-2.0	e41f23aaaf1ab4cb51900136232d148b81831e57f5676623c2fe01f172bbd65b
-rmp12	381	3045	14681	116	237	28	supplemental	116	1	min	Collected application		EPL-2.0	ae74af031683c4170746b6318650b06dc838b96ed75e134a19e4718624fda8be
-rmp13	2888	26061	159009	1213	1561	114	supplemental	1213	1	min	Collected application		EPL-2.0	99bab1d6bd26ffa31acf2b00ab7658f2e0e393f63b817a3761f2dc35b6e5f702
-rmp14	3312	20570	126155	1292	1960	60	supplemental	1292	1	min	Collected application		EPL-2.0	cef10914f0a0820e0d2fd67dfe107936b9b0772b7eb65a584d521958d9aface8
-rmp15	4285	7500	31982	2029	2224	32	supplemental	2029	1	min	Collected application		EPL-2.0	7727eae480c906e0ca9a6bc14d29191581cbcfff3188fe8a7983b56422c09b41
-rmp16	3959	15195	96406	1941	1989	29	supplemental	1941	1	min	Collected application		EPL-2.0	a99c467aef6ade4d3139d6d36a903d7a2bee12881f8b5f58df554032d46b17a9
-rmp17	4870	10163	59859	2587	2252	31	supplemental	2587	1	min	Collected application		EPL-2.0	3f3ac39a5e4605e43965f2a8bc10e84c50b8ec6ed69465bc0c44a988312716b5
-rmp18	3575	49498	348872	1481	2003	91	supplemental	1481	1	min	Collected application		EPL-2.0	0dd15bee364d12d5a367e976c36c715d2f53f6ccd4b14d56c1ca39d464b031d5
-rmp20	2730	24132	117633	802	1711	217	supplemental	802	1	min	Collected application		EPL-2.0	05a62083dca545e37dd6a23fd61854a39aebcb90a4944bb873eed0aabe199761
-rmp21	2744	24367	122860	887	1702	155	supplemental	887	1	min	Collected application		EPL-2.0	9f40df1278b4236f4256a04858179a0666431f53c4484673039297a495b6da3a
-rmp22	2604	29545	143480	820	1620	164	supplemental	820	1	min	Collected application		EPL-2.0	1a4e131bf1441c8cb58fc42521844fb68f70d208cc6e0670809234144229ba6c
-rmp23	4061	76736	340530	1736	2192	133	supplemental	1736	1	min	Collected application		EPL-2.0	992937b150bd3d99713d0c4e716e66fa8a0912ae7d85730dad94e38586c2db3b
-rmp24	4459	76702	363813	1702	2553	204	supplemental	1702	1	min	Collected application		EPL-2.0	e1002b1639d755e99784bb406c2b6957f2e5a2443ed596ccd98f9fdaf353f568
-rmp25	4017	76755	418145	1755	2083	179	supplemental	1755	1	min	Collected application		EPL-2.0	2df78702e052cfda8a2bf169aeedd451a4ebd1098ba95d3cb29c3b4906bbbe33
-rmp26	5376	77463	341885	2463	2763	150	supplemental	2463	1	min	Collected application		EPL-2.0	c021a7604454c8cb6124e4189da29e2d478c4f8c9a52148138d8d69383af415e
-rmp27	4951	77202	436558	2202	2556	193	supplemental	2202	1	min	Collected application		EPL-2.0	ba0f7b54536aa08884363ca348e881d02aac3992cbed67a0606d9ee768b46de5
-rmp28	4014	112261	635623	1755	2077	182	supplemental	1755	1	min	Collected application		EPL-2.0	9366d790fca515636487b75f7eeac64cafeb4db48bfcad32ae97c6a1dfdb0e6a
-sorrell3	169162	1024	338324	0	169162	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell3.html	Original MIPLIB terms	e69c365de9eb0c638fe4cfa82a67ffcd0a84792c509d935b9805ae1c79944f3f
-sorrell4	504451	2048	1008902	0	504451	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell4.html	Original MIPLIB terms	1787bd2c3cd9045387e8740f3b7c57fb9ad28a51aa1662ddec21a7aeb52c728a
-sorrell7	78848	2048	157696	0	78848	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell7.html	Original MIPLIB terms	9dc59e3d4e39ab32b03b8c002306203efbc208d860a102290653b2f8fe3bc645
-sorrell8	18944	2046	37888	0	18944	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell8.html	Original MIPLIB terms	c30f676626a75df5a48dc4c48f2d3a4d226b3e9a7e9e511c4d275b935c5f7874
-t1717	551	73885	325689	551	0	0	pure	326	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1717.html	Original MIPLIB terms	f2672f9861745d4c8925a40c7cf9344870c7b2da6136b1d331b176e4e22fc8bb
-t1722	338	36630	133096	338	0	0	pure	163	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1722.html	Original MIPLIB terms	c082336ddc966656cc084c90bdb281d50f5729901c8d6e0066196931c6c67daa
-z26	850513	17937	1715613	0	850499	14	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_z26.html	Original MIPLIB terms	63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783
+instance	rows	columns	nonzeros	partitioning	packing	covering	other_rows	cohort	native_slack_rows	native_eligible	sense	origin	source_url	license	sha256
+air03	124	10757	91028	124	0	0	0	pure	118	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air03.html	Original MIPLIB terms	3ad400c1afb949cf75b3da5fd7e74cff034684f3acdeb893e8e2c6e9fa934557
+air04	823	8904	72965	823	0	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air04.html	Original MIPLIB terms	54f5958f9d3395c45b7dfe70507117777ad914f42f4cd07d50d291bdb6a324a6
+air05	426	7195	52121	426	0	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_air05.html	Original MIPLIB terms	8e03d2b90834dc1fe15c908247fdd8baf76e208aa310508caa0734e5245692cc
+cdc7-4-3-2	14478	11811	259842	0	14478	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_cdc7-4-3-2.html	Original MIPLIB terms	7cb233a7b3df00065ebe43aff1e991ff2884e5defa8cc951b0c568ab25a754f4
+cod105	1024	1024	57344	0	1024	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_cod105.html	Original MIPLIB terms	f0007f47d356d70d1843e371ac75c7dbfdef4a2947785d47059e61821097e15a
+ds-big	1042	174997	4623442	1042	0	0	0	pure	1042	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ds-big.html	Original MIPLIB terms	1114f15fea99c5719b3d80ff766da83b28b49ff1fe3b8912cf6d012bd39bacb9
+ds	656	67732	1024059	656	0	0	0	pure	656	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ds.html	Original MIPLIB terms	21e91edbed3af66131a3f173149b0ef0cdb335f50f72f675bc2e589be971f4df
+eil33-2	32	4516	44243	32	0	0	0	pure	32	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eil33-2.html	Original MIPLIB terms	2d349f8ba12aaf170c9f8bf85327d6592cc0f4d89d300dfb77197acd34a7ffb1
+eilA101-2	100	65832	959373	100	0	0	0	pure	100	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eilA101-2.html	Original MIPLIB terms	b5e3dcc14719474fd6f58e4e090dc5e20add8a5858aaf9a6003e676238badf08
+eilA76	75	1422	10967	75	0	0	0	pure	75	1	min	Collected application		EPL-2.0	c5a1dad0e05d05c69bb8c3195fc148758ce755f275916eacccd131be13c2dd71
+eilB101.2	100	53444	577946	100	0	0	0	pure	100	1	min	Collected application		EPL-2.0	daaf9295a1f19fedcf90cfe319df8e96e9482e6549aabcbfb61f3b197e4c833d
+eilB101	100	2818	24120	100	0	0	0	pure	100	1	min	Collected application		EPL-2.0	0f27eec175bbfc29cdf0786bd20ab7d28ddee8ede0bebd64f97b56ce209e7e87
+eilB76	75	1060	6296	75	0	0	0	pure	75	1	min	Collected application		EPL-2.0	9023b3911fdd88acad72dda0e05d55df2b4158c3f41ff19d10fd25d4722796c2
+eilC76-2	75	28599	314837	75	0	0	0	pure	75	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_eilC76-2.html	Original MIPLIB terms	b8de2736ded25d43f5f4e63c6539f425fc309e27d410177898bd57dd3ba99ca0
+eilC76	75	1644	14673	75	0	0	0	pure	75	1	min	Collected application		EPL-2.0	37209c7d65aa5077b6ab29a1e27c5e2ebc75de48623faf06de59ab42cd43df66
+eilD76.2	75	30588	381749	75	0	0	0	pure	75	1	min	Collected application		EPL-2.0	cca357aca76d8b686de9a80db56018786ac5db16354c384c81ebd0e8e2b6af0d
+eilD76	75	1898	19111	75	0	0	0	pure	75	1	min	Collected application		EPL-2.0	6891b206c71e43493616264f738de9472954f780801c8830e7f9f16f1a204c1b
+irp	39	20315	98254	39	0	0	0	pure	39	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_irp.html	Original MIPLIB terms	c587a00599896816d3edf62c1bbed531c27000b635bcd0b9f913442a232792e7
+ivu06-big	1177	2277736	23125770	1177	0	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06-big.html	Original MIPLIB terms	804aef2f1868dbef52cdaf98acf1823c5b19bdc295be046fc043bf472a3c9894
+ivu06	1177	787239	8032303	1177	0	0	0	pure	1177	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu06.html	Original MIPLIB terms	c1bc0aa446a73e76f0c17a332c543e2dd37b52ba5e024d1f0f8ea88c7d49a02c
+ivu59	3436	2569996	36186332	3436	0	0	0	pure	3436	1	min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu59.html	Original MIPLIB terms	22a13e199b9cc055916a949d9dfeaaae40da5b151809b154db26b4949be0f986
+m100n500k4r1	100	500	2000	0	100	0	0	pure	0	0	min	Collected application		EPL-2.0	9637f3f99b3535f9285d79c3f2c85b0d9b69fac4feda027900dc924c3c396875
+neos-1440225	330	1285	14168	330	0	0	0	pure	0	0	min	Collected application		EPL-2.0	bf01cd7a79180122798510baaff1eecdf39712ef1442b505ee60b5189c938181
+neos-3226448-wkra	2208	10012	40048	2208	0	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-3226448-wkra.html	Original MIPLIB terms	30369351b7e9ee75bc2194894b8454a25b823199b8df747f7fe43e55a9d9a90e
+neos-807456	840	1635	4905	840	0	0	0	pure	0	0	min	Collected application		EPL-2.0	a7f2a0fa19b96ad580d2ad6d16643dfd8b5b6c6467f009f6592edf267d39bc2d
+nw04	36	87482	636666	36	0	0	0	pure	28	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_nw04.html	Original MIPLIB terms	c5ffad5996c481756028013399e052793e3ff3ec70e9f5f15c6bc471abe5389a
+p6b	5852	462	11704	0	5852	0	0	pure	0	0	min	Collected application		EPL-2.0	45fac8898c3c8bbd9a0321f499d8dff1d099873d2c10f3fdfa40649897452bd5
+pdistuchoa	26314	500	52628	0	26314	0	0	pure	0	0	min	Collected application		EPL-2.0	520e54df8dc1f5a5f1f0f311cdee5b1e393be31f5813c43c68d67e9ae16b56c3
+rmp01	2074	34544	177705	565	1344	0	165	supplemental	565	1	min	Collected application		EPL-2.0	bd0b13113626ba56f71901e50b4e5f2be15e890654e3de5897c82ecea9e67a27
+rmp02	2314	31195	157873	745	1439	0	130	supplemental	745	1	min	Collected application		EPL-2.0	6f79ff7ff8a835085cff8a4f1cf9c455978dde502e04e5ca9d96a2cfe2c3f18e
+rmp03	2225	22821	116443	766	1342	0	117	supplemental	766	1	min	Collected application		EPL-2.0	07f2269c20e597aebfb5b4f74346879da441c55e377a8ca897da55a5933f4c3a
+rmp04	2408	35127	180519	861	1443	0	104	supplemental	861	1	min	Collected application		EPL-2.0	45e1db172ff50719014f3cca593540ed1a200b7a6c362edc350a7409b3fc5ac6
+rmp05	292	974	4523	95	193	0	4	supplemental	95	1	min	Collected application		EPL-2.0	c4a7babc67102f513ae859523e964b87c3f36d10ac18bcf05da4d309aeadc758
+rmp06	254	679	2923	104	147	0	3	supplemental	104	1	min	Collected application		EPL-2.0	3894bab16809b38fc49ea5f5f398114edf07a3c5fa17ee739509bd82c411e96f
+rmp07	322	1216	5589	121	200	0	1	supplemental	121	1	min	Collected application		EPL-2.0	8e6e3c1e641da402d5aa546e97fbc1d6991cd0e30fc51692904a5ea7bc772f8f
+rmp08	329	1044	4750	122	193	0	14	supplemental	122	1	min	Collected application		EPL-2.0	cc6861fea5cd339985d6e0cf5fe257253bc0e5be5d13ab7a4c5dd52a1b4adee0
+rmp09	2534	28671	151641	917	1477	0	140	supplemental	917	1	min	Collected application		EPL-2.0	e9c8feb2034cbfba5def7d25c11f64115c66639793df6f9e69ce41fcd8b68e2f
+rmp10	2471	34938	188285	814	1532	0	125	supplemental	814	1	min	Collected application		EPL-2.0	45684ddc60dc8d09a69226260ccefb512d40134cbbe25faf28c705c15f4d66a1
+rmp11	3295	13798	80474	1443	1802	0	50	supplemental	1443	1	min	Collected application		EPL-2.0	e41f23aaaf1ab4cb51900136232d148b81831e57f5676623c2fe01f172bbd65b
+rmp12	381	3045	14681	116	237	0	28	supplemental	116	1	min	Collected application		EPL-2.0	ae74af031683c4170746b6318650b06dc838b96ed75e134a19e4718624fda8be
+rmp13	2888	26061	159009	1213	1561	0	114	supplemental	1213	1	min	Collected application		EPL-2.0	99bab1d6bd26ffa31acf2b00ab7658f2e0e393f63b817a3761f2dc35b6e5f702
+rmp14	3312	20570	126155	1292	1960	0	60	supplemental	1292	1	min	Collected application		EPL-2.0	cef10914f0a0820e0d2fd67dfe107936b9b0772b7eb65a584d521958d9aface8
+rmp15	4285	7500	31982	2029	2224	0	32	supplemental	2029	1	min	Collected application		EPL-2.0	7727eae480c906e0ca9a6bc14d29191581cbcfff3188fe8a7983b56422c09b41
+rmp16	3959	15195	96406	1941	1989	0	29	supplemental	1941	1	min	Collected application		EPL-2.0	a99c467aef6ade4d3139d6d36a903d7a2bee12881f8b5f58df554032d46b17a9
+rmp17	4870	10163	59859	2587	2252	0	31	supplemental	2587	1	min	Collected application		EPL-2.0	3f3ac39a5e4605e43965f2a8bc10e84c50b8ec6ed69465bc0c44a988312716b5
+rmp18	3575	49498	348872	1481	2003	0	91	supplemental	1481	1	min	Collected application		EPL-2.0	0dd15bee364d12d5a367e976c36c715d2f53f6ccd4b14d56c1ca39d464b031d5
+rmp20	2730	24132	117633	802	1711	0	217	supplemental	802	1	min	Collected application		EPL-2.0	05a62083dca545e37dd6a23fd61854a39aebcb90a4944bb873eed0aabe199761
+rmp21	2744	24367	122860	887	1702	0	155	supplemental	887	1	min	Collected application		EPL-2.0	9f40df1278b4236f4256a04858179a0666431f53c4484673039297a495b6da3a
+rmp22	2604	29545	143480	820	1620	0	164	supplemental	820	1	min	Collected application		EPL-2.0	1a4e131bf1441c8cb58fc42521844fb68f70d208cc6e0670809234144229ba6c
+rmp23	4061	76736	340530	1736	2192	0	133	supplemental	1736	1	min	Collected application		EPL-2.0	992937b150bd3d99713d0c4e716e66fa8a0912ae7d85730dad94e38586c2db3b
+rmp24	4459	76702	363813	1702	2553	0	204	supplemental	1702	1	min	Collected application		EPL-2.0	e1002b1639d755e99784bb406c2b6957f2e5a2443ed596ccd98f9fdaf353f568
+rmp25	4017	76755	418145	1755	2083	0	179	supplemental	1755	1	min	Collected application		EPL-2.0	2df78702e052cfda8a2bf169aeedd451a4ebd1098ba95d3cb29c3b4906bbbe33
+rmp26	5376	77463	341885	2463	2763	0	150	supplemental	2463	1	min	Collected application		EPL-2.0	c021a7604454c8cb6124e4189da29e2d478c4f8c9a52148138d8d69383af415e
+rmp27	4951	77202	436558	2202	2556	0	193	supplemental	2202	1	min	Collected application		EPL-2.0	ba0f7b54536aa08884363ca348e881d02aac3992cbed67a0606d9ee768b46de5
+rmp28	4014	112261	635623	1755	2077	0	182	supplemental	1755	1	min	Collected application		EPL-2.0	9366d790fca515636487b75f7eeac64cafeb4db48bfcad32ae97c6a1dfdb0e6a
+sorrell3	169162	1024	338324	0	169162	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell3.html	Original MIPLIB terms	e69c365de9eb0c638fe4cfa82a67ffcd0a84792c509d935b9805ae1c79944f3f
+sorrell4	504451	2048	1008902	0	504451	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell4.html	Original MIPLIB terms	1787bd2c3cd9045387e8740f3b7c57fb9ad28a51aa1662ddec21a7aeb52c728a
+sorrell7	78848	2048	157696	0	78848	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell7.html	Original MIPLIB terms	9dc59e3d4e39ab32b03b8c002306203efbc208d860a102290653b2f8fe3bc645
+sorrell8	18944	2046	37888	0	18944	0	0	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_sorrell8.html	Original MIPLIB terms	c30f676626a75df5a48dc4c48f2d3a4d226b3e9a7e9e511c4d275b935c5f7874
+t1717	551	73885	325689	551	0	0	0	pure	326	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1717.html	Original MIPLIB terms	f2672f9861745d4c8925a40c7cf9344870c7b2da6136b1d331b176e4e22fc8bb
+t1722	338	36630	133096	338	0	0	0	pure	163	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_t1722.html	Original MIPLIB terms	c082336ddc966656cc084c90bdb281d50f5729901c8d6e0066196931c6c67daa
+z26	850513	17937	1715613	0	850499	0	14	pure	0	0	min	MIPLIB 2017	https://miplib.zib.de/instance_details_z26.html	Original MIPLIB terms	63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783
+a05100	105	500	1000	100	0	0	5	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	1dacb2b84444c1206d0e1d4dd11e66ebda7b0ba819b22826e12fb460f51b3ea3
+a10100	110	1000	2000	100	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	3e0fb2319feb02aabaac26aa7020cc733617a91b3ed28d43ddd8783536c7fcc1
+a10200	210	2000	4000	200	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	1f1221af06dc6f2dc828d04fc74726e1de5b27b141fcfd1c4e0495b15d0425f4
+a20200	220	4000	8000	200	0	0	20	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	f862d1eb10ef3d688290c72e49d03ccd7bc7a8d729933cca58b3c31a6776726b
+a2864-99blp	22117	200787	20078717	17	21590	0	510	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_a2864-99blp.html	Original MIPLIB terms	fc6534e01c67dcab16d9fd83eaa93c8431ad9783f9039280d2f1a9fb07ee4e4a
+app2-1	1038	3283	8652	0	1036	0	2	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_app2-1.html	Original MIPLIB terms	62d2a688d4492184d71ba2105a92c08ecbf31ddc5c75eee24d7698a0e70a4799
+app2-2	335	1226	3130	0	333	0	2	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_app2-2.html	Original MIPLIB terms	3fe21e485c34546c07f062bfbe6b61fdec9e99b14a2a5a79345f52e941dc0ae4
+bupa.sc	5362	345	42860	0	0	5362	0	pure-covering			min	Collected benchmark		Original source terms	2b22ced96aef3b982757750584ae4929ca25de11d43159eb8687f0bd8abb967d
+c05100	105	500	1000	100	0	0	5	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	1d333855462332a84a1c2717bd2ab045c8cdb402c08621b09d4d32b4dd71d0c3
+c10100	110	1000	2000	100	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	eb97f5f9872cf416311de9eb244a17218a41647e02bbe45b467d5c0b7e3c0c14
+c10400	410	4000	8000	400	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	2182b90e93f9271ca181db354fc4fbfa43a80d4feca7e387adf9a5a59ae77009
+c201600	1620	32000	64000	1600	0	0	20	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	3c7f255d9b0c96d146e4cb7884c0d470a728348e84c6e8fce3c18836753ad6f2
+c20400	420	8000	16000	400	0	0	20	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	caf0294b005ea8193f640c29d20ce8c43ae0c938c598951ec88641285260c78b
+c60900	960	54000	108000	900	0	0	60	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	855cc3f0580087d2cd3d72e55748719d27e94d47c94224ee2d12ed69c1c57b7b
+cap6000	2176	6000	48243	90	1905	0	181	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_cap6000.html	Original MIPLIB terms	759069e16acf8209ded58636122ac1d229048ffdc90e220544cfabc0d78d06bf
+d05100	105	500	1000	100	0	0	5	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	3eafec8e216ba3bf01119695cab842dec9fdf63d9ecff3b0ee7caeee74586e4b
+d10100	110	1000	2000	100	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	91a9ac0a43b1e5987488a1bc9a63fcdaf6629141b35635984795ec2394ca5f8a
+d20200	220	4000	8000	200	0	0	20	assignment-capacity			min	MIPLIB 2017	https://miplib.zib.de/instance_details_d20200.html	Original MIPLIB terms	571066b0f22ed1b041bcb3b53f3f0ea5b6b9bc35f2b4c2bd2fa3037001d0b4d5
+d801600	1680	128000	256000	1600	0	0	80	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	1ffd932daa273ee73901f8ae0e805d03032d84556c532abc21cac6cffcfef538
+da_BPWC_3_8_4	662614	25450	1374129	500	661615	0	499	spp-dominant			min	Collected benchmark		Original source terms	28f11d85bd192b830c4b4fc878eddde912b7c6c664fbcce43eeb1cad4416f5de
+e10400	410	4000	8000	400	0	0	10	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	1e589cc64d731688cb3cd0c6c638883f479afc9e1cca591415c07fa3dbeeb6d0
+e201600	1620	32000	64000	1600	0	0	20	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	ec9af7499d6a6129e1bcee1973b32fbab1eb08075b4e4bb59caf4cdc33745c41
+e20200	220	4000	8000	200	0	0	20	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	470d7bee13f9572f8c83bc792647213bd9d474b5371006d9ac9efea600bb87cb
+e401600	1640	64000	128000	1600	0	0	40	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	3a9b348b398c9f15acc31fe1a7c4e2e0550da28fc9e5a0a0250ba98e51dc6007
+e40400	440	16000	32000	400	0	0	40	assignment-capacity			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	0fae3dd54fd4809ec54ddef9142c47a8729fa823282eaf7159f90879feced1e5
+enigma	21	100	289	20	0	0	1	spp-dominant			min	MIPLIB 3	https://miplib.zib.de/miplib3/	Original MIPLIB terms	2cd57ad9c0b32b6b13a91c6c61211a00cbf47568bb8f0da01f969c1442c503dc
+ex1010-pi	1468	25200	102114	0	0	1468	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_ex1010-pi.html	Original MIPLIB terms	05e2a67ffff4e28912ce90ef60b9dd855257c1e36fca2a8b87981983d9edbdf8
+f2000	10500	4000	29500	0	2000	8500	0	pure-mixed			min	MIPLIB 2017	https://miplib.zib.de/instance_details_f2000.html	Original MIPLIB terms	56125eedea2317d23df9715fa39ac86ef7e9bfd572893662dabfac83690567f4
+fast0507	507	63009	409349	0	0	507	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_fast0507.html	Original MIPLIB terms	91c7390d814a24bc0c6b5edbc0b1b748d89f4ea75e655bc37b0406a86b8aee11
+glass-sc	6119	214	63918	0	0	6119	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_glass-sc.html	Original MIPLIB terms	2660c530ab32975e55c881d33208098eb0c4b281c6c3d50b029c7fd5a242019c
+gmut-75-50	2565	68865	571475	0	2548	0	17	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_gmut-75-50.html	Original MIPLIB terms	d1c2013b69fc88fc6a34b5037f4de195f1f775186ecdd083629a398f1fe88d73
+gmut-76-50	2586	68865	470045	0	2569	0	17	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_gmut-76-50.html	Original MIPLIB terms	cc5a3eb49c5c896b819424770c19d7e4aba0f31dd89abd170eb9bafce047aede
+hanoi5	16399	3862	39718	0	1931	14468	0	pure-mixed			min	MIPLIB 2017	https://miplib.zib.de/instance_details_hanoi5.html	Original MIPLIB terms	282cbb87673bfa237d7a9f0b584dae650e58eec176f082165e3f94a6ccd9e05c
+iis-100-0-cov	3831	100	22986	0	0	3831	0	pure-covering			min	Collected benchmark		Original source terms	e513e9b089be86299d859a773154ad71a21d0b6a113d9c8031a4c6f489f5db6b
+iis-bupa-cov	4803	345	38392	0	0	4803	0	pure-covering			min	Collected benchmark		Original source terms	25744d0e164ff8ef175613269e8eeb96614cffcb2efbd3e235195018ffe28b59
+iis-glass-cov	5375	214	56133	0	0	5375	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_iis-glass-cov.html	Original MIPLIB terms	da70d643f16e8c9cc5808cd535a0e9c7df55e75e99ee31e15f26216aa079e7df
+iis-hc-cov	9727	297	142971	0	0	9727	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_iis-hc-cov.html	Original MIPLIB terms	39dd448c114ac67654435cd29453cd5f114c8eb0f57b199627761d66673195d0
+iis-pima-cov	7201	768	71941	0	0	7201	0	pure-covering			min	Collected benchmark		Original source terms	06f5c7e51cbda9e5093adff6db86b5b676a8224dae0a185db9ec47c225e72475
+ivu52	2116	157591	2179476	2110	0	0	6	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_ivu52.html	Original MIPLIB terms	3710df49188a0591b16c46d32fa8764a6f313bcb864abd5fb97d2a6f23d5ba5e
+keller4cpart	327198	9606	663660	171	317592	0	9435	spp-dominant			min	Collected benchmark		Original source terms	ba244b4d049c3acaf391988e04b41bb662fd29a6ca14f4cc2444434c6bd7f592
+l152lav	97	1989	9922	95	0	0	2	spp-dominant			min	MIPLIB 3	https://miplib.zib.de/miplib3/	Original MIPLIB terms	d862de41f2f3cf69a46048dda6c3d7d6b68d37d3af14c03e29a1bed05d504ff5
+mod010	146	2655	11203	144	0	0	2	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_mod010.html	Original MIPLIB terms	e41ed01bfa1a3180e8180e35617319564516bc932296d537358933b87483891e
+monks-2.test.sc	6543	432	44897	0	0	6543	0	pure-covering			min	Collected benchmark		Original source terms	e18332e958c7efdd6f6ddccd316a2ed93c6ba320977546a39b316f0851853d66
+monks-2.train.sc	6990	169	50691	0	0	6990	0	pure-covering			min	Collected benchmark		Original source terms	01f7a0fbeb72a597b2f88788122f50b51e8d24f265d670c92f5523f56b05383d
+n3div36	4484	22120	340740	0	4424	2	58	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_n3div36.html	Original MIPLIB terms	cd26f712a2873ac77bbc30df522d0bbaf1b4f0c4214ab1f804bb67d43f8f62d8
+neos-1516309	489	4500	30400	0	390	93	6	mixed-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-1516309.html	Original MIPLIB terms	3e3687c3a3d3dc36588ce71932d59d613896fa641b5a6405e5533f22da223a7e
+neos-1599274	1237	4500	46800	0	1140	91	6	mixed-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-1599274.html	Original MIPLIB terms	e79d8c4279ec8ce24e7685fbef96315854c2775d42e7610dd43d75ce1979adc2
+neos-1620770	9296	792	19292	35	8470	0	791	spp-dominant			min	Collected benchmark		Original source terms	24610be24e7d5e25fbb99cf589e30f38869c8f57d5f0525eb3d0c068b7a5e27f
+neos-1622252	9695	828	20125	35	8855	0	805	spp-dominant			min	Collected benchmark		Original source terms	cc58d45ea0f4639675b141f0a80de4a9d00d8b544ee25e8137859aafa32fd8fa
+neos-777800	479	6400	32000	0	478	0	1	spp-dominant			min	Collected benchmark		Original source terms	9f4a651f89d40d41d783a85098f52a3938474a95964327a9fa899be4b854b0b3
+neos-913984	1076	76000	152000	1000	0	0	76	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_neos-913984.html	Original MIPLIB terms	e5fe358fdd66d8e72a87c65298c27cf2a58a4aadd4367cd896d5a69fbc89e572
+P1	304432	11824	620645	0	292588	0	11844	spp-dominant			min	Collected benchmark		Original source terms	791dccb6b94a1426e936f6f6a4edc13bc3b0097bca94808c70c2a6d754efe5bd
+page-blocks.horzline.sc	7896	5473	93947	0	0	7896	0	pure-covering			min	Collected benchmark		Original source terms	829970c4dc0ccb90fb917487878eccc8397d39289337b11a6abca303d9ab589a
+page-blocks.pictures.sc	5503	5473	66035	0	0	5503	0	pure-covering			min	Collected benchmark		Original source terms	8fe67ec321c6eadfc806c1ff9d9ba4cac4e13653a0cf04f04f7aec347e7baed9
+pima.sc	9044	768	90346	0	0	9044	0	pure-covering			min	Collected benchmark		Original source terms	add97d1bcac575585e0d32badf0874f216ff5092a5bbfe648cc3525b9b6e4b92
+ponderthis0517-inf	78	975	2925	26	52	0	0	pure			min	MIPLIB 2017	https://miplib.zib.de/instance_details_ponderthis0517-inf.html	Original MIPLIB terms	a3ba0e1741e48dbef10d80ecb3efd59aff48ffffd5e2a83c38ecd6fb59b9ff98
+ramos3	2187	2187	32805	0	0	2187	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_ramos3.html	Original MIPLIB terms	2d2d27fa5371defa54ff0d5899ef84e3a56c79c321815e6bfed5d5e3a16effe2
+rmp19	5024	77393	372608	2393	2535	0	96	supplemental			min	Collected application		EPL-2.0	73d9be5905aee9524120ffe025a93aa1128408b4c0fe17effdd54d1173ea87f0
+rvb-sub	225	33765	984143	223	0	0	2	spp-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_rvb-sub.html	Original MIPLIB terms	caeec9021ec0e1da0d03ea9e602aa033e4c53cc3b5ba9bfa8fa34a7089b9e8b2
+scpj1	1000	100000	1000000	0	0	1000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	281e5c7d977c567967805c832f3c0d1da97307323a1fab0d0922bb53f5a8b5c7
+scpj3	1000	100000	1000000	0	0	1000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	f4b7ea64964f59a2e840c3d4fe4d98def4e91d325a0e1430ea665f4ddb91ac7f
+scpj4scip	1000	99947	999893	0	0	1000	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_scpj4scip.html	Original MIPLIB terms	df89aed179b4670acd415f981377794e4f90eb9d86b2ef927de13c46708d4080
+scpk1	2000	100000	1000000	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	62598daff7fa96ffac397703ef006b3982351138c6778ee47da3feff04fa489e
+scpk1_core	2000	1408	15705	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	e2a43ee20aa8a2504967f66fd5cff0d94a7223b5e12519ff0168f85db54b62fa
+scpk2_core	2000	1444	15885	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	aed0f29d93b14109c64cfcbe5728879b2e37ca666f0eaabffc299041491c3bc3
+scpk3	2000	100000	1000000	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	3f32de9bf21aaa6b0aaccc77bf047745fea1fd74fe01da7e52cfa49bb9f31adb
+scpk3_core	2000	1451	15794	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	98a1ff6ac6fbc8d8f17234be69800490b3603ffdfc77e3244eee12a6401fc797
+scpk4	2000	100000	1000000	0	0	2000	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_scpk4.html	Original MIPLIB terms	093059e2d4caa1a724dd429342ee301517ac00e4163872e3eb9f310228a7fe9d
+scpk4_core	2000	1443	15894	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	99fed4a29cc072a1e33fc6bce304cea40d95e88c080f5953410da96b569df723
+scpk5_core	2000	1425	15613	0	0	2000	0	pure-covering			min	OR-Library	https://people.brunel.ac.uk/~mastjjb/jeb/info.html	Original source terms	e5b124f33c98f59f57e3a4d518ea45ce803327b47f0268a07516f76704a09ed5
+scpl4	2000	200000	2000000	0	0	2000	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_scpl4.html	Original MIPLIB terms	5ee51ae9acd1e9f23490a7aee4fb9103e95253a9d41b98097a70a1fe4aa388a8
+scpm1	5000	500000	6250000	0	0	5000	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_scpm1.html	Original MIPLIB terms	fef145329bf9dd25fd9ff59a51816c044adf41ae627a23ab8c93eeb31cffed41
+scpn2	5000	1000000	12500000	0	0	5000	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_scpn2.html	Original MIPLIB terms	4dd5529879b2bde7051913d61968c9e731e226d3cf6e84eedb4ef0de735fbc69
+seymour	4944	1372	33549	0	0	4944	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_seymour.html	Original MIPLIB terms	654f87c1a97da00ef6a894972463c99d08090c3912e99335c2c7062254b13285
+seymour-disj-10	5108	1209	64704	0	0	4808	300	covering-dominant			min	Collected benchmark		Original source terms	98587388e593cda756cbd0a88f2e63c2295e5d2fcec18ea59ec4ef2d3414a76a
+stein15inf	37	15	135	0	0	35	2	covering-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_stein15inf.html	Original MIPLIB terms	ccb3b1a6a84ce77b42659a2799701c95e6b5bdf1676fc759f10957ea60242fdc
+stein27	118	27	378	0	0	117	1	covering-dominant			min	MIPLIB 3	https://miplib.zib.de/miplib3/	Original MIPLIB terms	c4805ae725b6facc58b65b9cd7fa8bd906f2c18801bcfc40cf75dd05f450caae
+stein45	331	45	1034	0	0	330	1	covering-dominant			min	MIPLIB 3	https://miplib.zib.de/miplib3/	Original MIPLIB terms	ae20a108ca34d80e85f7f754c95a53581c2b38471564784cfd571481b10065a2
+stein45inf	332	45	1079	0	0	330	2	covering-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_stein45inf.html	Original MIPLIB terms	980e5e737fd24b511021159eeb19d612be5b858206d4f87333c4fafb2a52a184
+sts405	27270	405	81810	0	0	27270	0	pure-covering			min	Collected benchmark		Original source terms	616ca96436af3bb472443e06316abef3c87a941bef666ec96b079a03cfbe90a2
+sts729	88452	729	265356	0	0	88452	0	pure-covering			min	Collected benchmark		Original source terms	07a7c15ac2e13f0cba009ad9f8cdbcb1fe2d1ede63d43545a1d0ab0a5ac6aa2e
+supportcase30	1028	1024	12288	0	0	1024	4	covering-dominant			min	MIPLIB 2017	https://miplib.zib.de/instance_details_supportcase30.html	Original MIPLIB terms	a1f7a043032f386646820ef81680d69fe12407c8cf1fac856e217dc0f2a50e63
+T1_300_5000_0	300	300	10300	0	0	300	0	pure-covering			min	Collected benchmark		Original source terms	25603ef6dce2a4d768da7d6bb3f5c6dabdcdd3f96c010d65c3de4387c2ed0902
+T2_200_2000_0	200	200	4200	0	0	200	0	pure-covering			min	Collected benchmark		Original source terms	7def594a2ce2fa47ebf98c2a288e6f4e8aa76dd5bd15463f7f0669f620e05e79
+T2_300_1000_0	300	300	2300	0	0	300	0	pure-covering			min	Collected benchmark		Original source terms	a2fd7af05977a34e70c4d1b213576a430e063a97024e1a57cde0fb81e4079eda
+T2_300_5000_0	300	300	10300	0	0	300	0	pure-covering			min	Collected benchmark		Original source terms	adbf409e93d8b02e0842e639f723afbcc76b0c705c7983425355e5792209228b
+trd445c	96133	1431	195080	0	96132	0	1	spp-dominant			min	Collected benchmark		Original source terms	2394598233423a9baf9a37ea0be87498b9580ebdfe2bcabdfbbd3dc7b631e8fe
+v150_d50_2hopCDS	5587	150	206279	0	0	5587	0	pure-covering			min	Collected benchmark		Original source terms	915718ca45e4127ae73465b3adc83c979e349e687d46c5af452b65d864220c36
+v150d30-2hopcds	7822	150	103991	0	0	7822	0	pure-covering			min	MIPLIB 2017	https://miplib.zib.de/instance_details_v150d30-2hopcds.html	Original MIPLIB terms	96e46db039d03b17077f785a746b474874266079b3c1d2b25ad47e90c6032f56
+wnq-n100-mw99-14	656900	10000	1333400	0	656700	200	0	pure-mixed			min	MIPLIB 2017	https://miplib.zib.de/instance_details_wnq-n100-mw99-14.html	Original MIPLIB terms	6efc9d03915c668ed52bc3dd7882cad71b855dfb475f40a7297a186cb540a4e8

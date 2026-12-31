@@ -1,0 +1,7 @@
+instance	reason
+scpj4_scip	Duplicate of the MIPLIB 2017 model scpj4scip (identical body, different NAME record)
+stein9inf	Only 85.7% of rows are set rows, below the 90% SPPC-dominant threshold
+wqueens-100	Trivial: minimises positive weights over packing rows only, so the zero vector is optimal
+wqueens-200	Trivial: minimises positive weights over packing rows only, so the zero vector is optimal
+wqueens-300	Trivial: minimises positive weights over packing rows only, so the zero vector is optimal
+wqueens-50	Trivial: minimises positive weights over packing rows only, so the zero vector is optimal

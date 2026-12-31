@@ -61,3 +61,93 @@ sorrell8	optimal	-350	min	MIPLIB v38
 t1717	best_known	158260	min	MIPLIB v37 / local BKS
 t1722	best_known	108953.0	min	MIPLIB v37 / local BKS
 z26	best_known	-1204.0	min	MIPLIB v38
+a05100	best_known	1698	min	local reference (imported, gap 0.0001606167683906360424028268551)
+a10100	best_known	1360	min	local reference (imported, gap 0.001061085972850735294117647059)
+a10200	optimal	2623.0	min	local reference (optimal, gap 0.0)
+a20200	optimal	2339.0	min	local reference (optimal, gap 0.0)
+a2864-99blp	best_known	-257	min	MIPLIB 2017 v36 solu
+app2-1	optimal	19294.125	min	MIPLIB 2017 v36 solu
+app2-2	optimal	212040.3571429	min	MIPLIB 2017 v36 solu
+bupa.sc	optimal	35.0	min	local reference (optimal, gap 0.0)
+c05100	optimal	1931.0	min	local reference (optimal, gap 0.0)
+c10100	optimal	1402.0	min	local reference (optimal, gap 0.0)
+c10400	best_known	5597	min	local reference (imported, gap 0.001053443111381990351974271931)
+c201600	optimal	18803.0	min	local reference (optimal, gap 0.0)
+c20400	best_known	4782	min	local reference (imported, gap 0.001641480034108741112505227938)
+c60900	best_known	9326.0	min	local reference (time_limit, gap 0.000107)
+cap6000	optimal	-2451377	min	MIPLIB 2017 v36 solu
+d05100	optimal	6353.0	min	local reference (optimal, gap 0.0)
+d10100	best_known	6350.0	min	local reference (time_limit, gap 0.001102)
+d20200	best_known	12237.0	min	MIPLIB 2017 v36 solu
+d801600	best_known	97141	min	local reference (imported, gap 0.001101491646164441379026363739)
+da_BPWC_3_8_4	best_known	122	min	local reference (imported, gap 0.3723991803278686065573770492)
+e10400	optimal	45749.0	min	local reference (optimal, gap 0.0)
+e201600	optimal	180660.0	min	local reference (optimal, gap 0.0)
+e20200	optimal	22379.0	min	local reference (optimal, gap 0.0)
+e401600	optimal	178308.0	min	local reference (optimal, gap 0.0)
+e40400	best_known	44564	min	local reference (imported, gap 0.0009104073921389462346288483978)
+enigma	optimal	0	min	MIPLIB 3 optimum
+ex1010-pi	best_known	233.0	min	MIPLIB 2017 v36 solu
+f2000	best_known	1810.0	min	MIPLIB 2017 v36 solu
+fast0507	optimal	174	min	MIPLIB 2017 v36 solu
+glass-sc	optimal	23	min	MIPLIB 2017 v36 solu
+gmut-75-50	optimal	-14180699.047	min	MIPLIB 2017 v36 solu
+gmut-76-50	best_known	-14171893.7789212	min	MIPLIB 2017 v36 solu
+hanoi5	optimal	1931	min	MIPLIB 2017 v36 solu
+iis-100-0-cov	best_known	29	min	local reference (imported, gap 0.4252873563218390344827586207)
+iis-bupa-cov	best_known	36	min	local reference (imported, gap 0.2639661978460237222222222222)
+iis-glass-cov	optimal	20.99999999999999	min	MIPLIB 2017 v36 solu
+iis-hc-cov	optimal	17	min	MIPLIB 2017 v36 solu
+iis-pima-cov	best_known	33	min	local reference (imported, gap 0.193321533663246969696969697)
+ivu52	optimal	481.0068	min	MIPLIB 2017 v36 solu
+keller4cpart	best_known	25	min	local reference (imported, gap 0.70666666666666668)
+l152lav	optimal	4722	min	MIPLIB 3 optimum
+mod010	optimal	6548	min	MIPLIB 2017 v36 solu
+monks-2.test.sc	best_known	70	min	local reference (imported, gap 0.1485234253002251428571428571)
+monks-2.train.sc	best_known	42	min	local reference (imported, gap 0.2382835703197905238095238095)
+n3div36	optimal	130800	min	MIPLIB 2017 v36 solu
+neos-1516309	optimal	35954	min	MIPLIB 2017 v36 solu
+neos-1599274	optimal	32075.6	min	MIPLIB 2017 v36 solu
+neos-1620770	best_known	9	min	local reference (imported, gap 0.8888888888888888666666666667)
+neos-1622252	optimal	9.0	min	local reference (optimal, gap 0.0)
+neos-777800	optimal	-80	min	local reference (imported, gap 0)
+neos-913984	optimal	1000	min	MIPLIB 2017 v36 solu
+P1	best_known	427	min	local reference (imported, gap 0.9492553420466295784543325527)
+page-blocks.horzline.sc	best_known	37.0	min	local reference (time_limit, gap 0.054054)
+page-blocks.pictures.sc	best_known	30	min	local reference (imported, gap 0.3162379792141196666666666667)
+pima.sc	best_known	37	min	local reference (imported, gap 0.249337727002814)
+ponderthis0517-inf	infeasible		min	MIPLIB 2017 v36 solu
+ramos3	best_known	186.0	min	MIPLIB 2017 v36 solu
+rmp19	best_known	224437.09295305959	min	local BKS
+rvb-sub	optimal	16.08499802	min	MIPLIB 2017 v36 solu
+scpj1	best_known	131.0	min	local reference (time_limit, gap 0.19084)
+scpj3	best_known	131.0	min	local reference (time_limit, gap 0.19084)
+scpj4scip	best_known	128	min	MIPLIB 2017 v36 solu
+scpk1	best_known	310.0	min	local reference (time_limit, gap 0.132258)
+scpk1_core	best_known	311	min	local reference (imported, gap 0.1413221365588130546623794212)
+scpk2_core	best_known	326.0	min	local reference (time_limit, gap 0.125767)
+scpk3	best_known	320.0	min	local reference (time_limit, gap 0.11875)
+scpk3_core	best_known	319.0	min	local reference (time_limit, gap 0.115987)
+scpk4	best_known	318.0	min	MIPLIB 2017 v36 solu
+scpk4_core	best_known	321.0	min	local reference (time_limit, gap 0.115265)
+scpk5_core	best_known	315.0	min	local reference (time_limit, gap 0.11746)
+scpl4	best_known	259.0	min	MIPLIB 2017 v36 solu
+scpm1	best_known	540.0	min	MIPLIB 2017 v36 solu
+scpn2	best_known	485.0	min	MIPLIB 2017 v36 solu
+seymour	optimal	423	min	MIPLIB 2017 v36 solu
+seymour-disj-10	best_known	287	min	local reference (imported, gap 0.02154070523793087108013937282)
+stein15inf	infeasible		min	MIPLIB 2017 v36 solu
+stein27	optimal	18	min	MIPLIB 3 optimum
+stein45	optimal	30	min	MIPLIB 3 optimum
+stein45inf	infeasible		min	MIPLIB 2017 v36 solu
+sts405	best_known	343	min	local reference (imported, gap 0.6064139941690970262390670554)
+sts729	best_known	648	min	local reference (imported, gap 0.6249999999999996913580246914)
+supportcase30	unknown		min	MIPLIB 2017 v36 solu (open)
+T1_300_5000_0	best_known	404	min	local reference (imported, gap 0.3443593695967180693069306931)
+T2_200_2000_0	best_known	1043	min	local reference (imported, gap 0.02885034428658590604026845638)
+T2_300_1000_0	best_known	736	min	local reference (imported, gap 0.02038043478260869565217391304)
+T2_300_5000_0	optimal	2004.0	min	local reference (optimal, gap 0.0)
+trd445c	best_known	-153419.078836	min	local reference (imported, gap 0.032600247097495419875315826)
+v150_d50_2hopCDS	best_known	13	min	local reference (imported, gap 0.5965787625103009230769230769)
+v150d30-2hopcds	optimal	41.0	min	MIPLIB 2017 v36 solu
+wnq-n100-mw99-14	optimal	259	min	MIPLIB 2017 v36 solu

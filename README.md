@@ -1,9 +1,27 @@
-# SPP-dominant MIP instances
+# Set packing, partitioning and covering instances (SPPC collection)
 
-A research collection combining **MIPLIB 2017** models with additional real
-application models collected over the years. The collection contains **62**
-instances: **35 pure binary set packing/partitioning models** and **27
-separately labeled supplemental application models** (RMP). **Pure SPP** means
+A research collection of binary programs dominated by set packing
+(`Σx ≤ 1`), set partitioning (`Σx = 1`) and set covering (`Σx ≥ 1`) rows,
+combining **MIPLIB 2017** models, classic benchmark libraries and real
+application models collected over the years. It contains **152** models:
+
+| Cohort | Models | Definition |
+|---|---:|---|
+| `pure` | 36 | only packing/partitioning rows (plus redundant empty rows) |
+| `supplemental` | 28 | RMP application models, at least 90% packing/partitioning rows |
+| `pure-covering` | 38 | only covering rows |
+| `pure-mixed` | 3 | covering and packing/partitioning rows only |
+| `spp-dominant` | 20 | at least 90% set rows, under 5% of them covering |
+| `mixed-dominant` | 2 | at least 90% set rows, 5–50% of them covering |
+| `covering-dominant` | 6 | at least 90% set rows, at least 50% of them covering |
+| `assignment-capacity` | 19 | OR-Library generalised assignment: partitioning rows plus capacity knapsacks |
+
+The first 62 models (`pure` and `supplemental`, below) formed the original
+SPP-dominant collection; the [SPPC extension](#sppc-extension) added the other
+cohorts, `rmp19` and `ponderthis0517-inf`.
+
+The original 62 comprise **35 pure binary set packing/partitioning models** and
+**27 separately labeled supplemental application models** (RMP). **Pure SPP** means
 all nonempty rows are positive-unit set packing or partitioning rows; redundant
 empty rows are allowed. **SPP-dominant** means at least 90% of the original
 rows are such packing or partitioning rows. Counts use exact row checks, not
@@ -52,6 +70,30 @@ distributed models.
 Reference objectives are in [bks.tsv](bks.tsv). For `rmp20`–`rmp28`, the
 [solution files](solutions/) contain all nonzero values of validated
 incumbents in CBC `.sol` format; omitted variables are zero.
+
+## SPPC extension
+
+The extension screened the MIPLIB 2017 collection (1065 models) and the
+local `2017+spp` benchmark set (442 models) with `tools/row_scan.cpp`, an exact
+raw-row classifier: a set row has only binary columns, all coefficients +1 and
+right-hand side 1. Rows whose coefficients are all −1 are normalised before
+counting (for example `ramos3` writes covering rows as `−Σx ≤ −1`), but the
+models are distributed **unchanged**. A model qualifies when at least 90% of
+its nonempty rows are set rows. `tools/add_sppc_cohorts.py --help` assigns the
+cohorts in the table above and appends the models, checksums and references.
+[metadata/sppc-additions.tsv](metadata/sppc-additions.tsv) lists column types,
+empty rows and negated set rows per added model;
+[metadata/sppc-exclusions.tsv](metadata/sppc-exclusions.tsv) records the
+models left out: the four `wqueens` models (positive weights minimised over
+packing rows only, so zero is optimal), `scpj4_scip` (a renamed duplicate of
+`scpj4scip`) and `stein9inf` (85.7% set rows).
+
+References for the added models come from the MIPLIB 2017 v36 solution file,
+known MIPLIB 3 optima (`enigma`, `l152lav`, `stein27`, `stein45`) or local
+reference runs. A local value is marked `optimal` only when its recorded gap
+is zero; `supportcase30` is open (`unknown`), and `stein15inf`, `stein45inf`
+and `ponderthis0517-inf` are infeasible. Results of the SppGrasp experiments
+below refer to the original 62 models.
 
 ## CBC SppGrasp experiment
 
@@ -140,7 +182,9 @@ using the commits and flags recorded in the experiment manifest. Compile
 `tools/extract_features.cpp` against the installed `cbc` and `osi-clp`
 pkg-config packages. `tools/curate.py --help` describes the original 403-model structural
 screening. Running it rewrites the catalogs and does not reproduce the later
-RMP and MIPLIB collection additions.
+RMP and MIPLIB collection additions. Compile `tools/row_scan.cpp` the same way
+(`osi-clp` only) and pass its output to `tools/add_sppc_cohorts.py` to
+reproduce the SPPC extension.
 
 `tools/run_study.py --help` runs and validates a frozen paired benchmark.
 `tools/report.py --help` regenerates whole-collection statistics and figures
@@ -159,8 +203,10 @@ directory to regenerate the PDF.
 
 Original application models contributed by the collection maintainer, new
 scripts and documentation are provided under **EPL-2.0** (see [LICENSE](LICENSE)).
-MIPLIB models retain their **original authorship and terms**; this repository
-does not relicense third-party models as EPL-2.0. Each model's attribution is
+MIPLIB models and the other third-party benchmark models (OR-Library and
+collected benchmarks, licensed as "Original source terms" in `instances.tsv`)
+retain their **original authorship and terms**; this repository does not
+relicense third-party models as EPL-2.0. Each model's attribution is
 listed in `instances.tsv`. Source details unavailable for contributed models
 are left unspecified rather than invented.
 

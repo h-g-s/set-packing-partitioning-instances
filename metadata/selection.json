@@ -21,5 +21,16 @@
     "instances": ["rmp26", "rmp27", "rmp28"],
     "rule": "Supplemental application models: binary, positive-unit SPP rows and redundant empty rows",
     "provenance_file": "rmp26-28-provenance.tsv"
+  },
+  "sppc_extension": {
+    "instances_added": 90,
+    "collection_size": 152,
+    "screened": "MIPLIB 2017 collection (1065 models) and the local 2017+spp set (442 models)",
+    "rule": "Binary set rows (all coefficients +1, or all -1 after sign normalisation, right-hand side 1) form at least 90% of nonempty rows; cohorts by covering share and other rows, see tools/add_sppc_cohorts.py",
+    "scanner": "tools/row_scan.cpp",
+    "additions_file": "metadata/sppc-additions.tsv",
+    "exclusions_file": "metadata/sppc-exclusions.tsv",
+    "miplib_solu": "MIPLIB 2017 v36",
+    "miplib_solu_sha256": "9236602294c1a5aca5248b6f7d03689a7533ea3cb3f3d92cff962e752e20af84"
   }
 }
